@@ -1,0 +1,77 @@
+/* ---------- Theme colors ---------- */
+:root {
+  --bg: #f7f8fb; --surface: #ffffff; --text: #172033; --muted: #526078;
+  --accent: #234e9d; --on-accent: #ffffff; --line: #d8deea;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0f1726; --surface: #182338; --text: #e8edf7; --muted: #abb7ce;
+  --accent: #93b7ff; --on-accent: #0f1726; --line: #2d3b56;
+  color-scheme: dark;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--bg); color: var(--text); font: 1.05rem/1.7 system-ui, -apple-system, "Segoe UI", sans-serif; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+h1 { font-size: clamp(2.6rem, 8vw, 4.5rem); }
+h2 { font-size: 1.8rem; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.wrap { width: min(1050px, 100% - 2.5rem); margin-inline: auto; }
+.muted { color: var(--muted); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 20; background: var(--surface); padding: .5rem 1rem; }
+
+/* ---------- Header ---------- */
+.header { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; min-height: 4.2rem; }
+.logo { font: 700 1.25rem Georgia, serif; text-decoration: none; margin-right: auto; }
+.menu { display: flex; gap: 1.25rem; list-style: none; }
+.menu a { color: var(--text); text-decoration: none; padding: .4rem 0; border-bottom: 2px solid transparent; }
+.menu a:hover, .menu a.active { color: var(--accent); border-color: var(--accent); }
+.controls { display: flex; gap: .5rem; }
+.icon-btn { font: inherit; font-size: .9rem; cursor: pointer; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: .35rem .75rem; }
+.menu-btn { display: none; }
+
+/* ---------- Hero ---------- */
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; padding-block: 5rem; animation: enter .6s ease-out; }
+@keyframes enter { from { opacity: 0; transform: translateY(12px); } }
+.lead { font-size: 1.25rem; margin-block: 1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.btn { background: var(--accent); color: var(--on-accent); border: 2px solid var(--accent); border-radius: 6px; padding: .65rem 1.3rem; font-weight: 600; text-decoration: none; transition: transform .2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-outline { background: transparent; color: var(--accent); }
+.code { background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: 8px; padding: 1.5rem; overflow-x: auto; font-size: .95rem; }
+
+/* ---------- Sections ---------- */
+.section { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 2rem; padding-block: 3.5rem; border-top: 1px solid var(--line); }
+.section p + p { margin-top: .6rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .75rem; list-style: none; margin-top: 1rem; }
+.tags li { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: .5rem 1.25rem; font-weight: 600; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card { background: var(--surface); border: 1px dashed var(--muted); border-radius: 10px; padding: 1.25rem; }
+.card h3 { margin-block: .75rem .5rem; }
+.badge { font-size: .8rem; color: var(--muted); border: 1px solid var(--line); border-radius: 20px; padding: .1rem .6rem; }
+address { font-style: normal; }
+.footer { border-top: 1px solid var(--line); padding-block: 1.5rem; color: var(--muted); }
+
+/* ---------- Tablet and mobile ---------- */
+@media (max-width: 760px) {
+  .hero, .section { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .hero { padding-block: 3rem; }
+  .js .menu-btn { display: block; }
+  nav { order: 3; width: 100%; }
+  .menu { flex-direction: column; gap: .25rem; padding-bottom: 1rem; }
+  .js .menu { display: none; }
+  .js .menu.open { display: flex; }
+  html:not(.js) .header { position: static; }
+}
+
+/* ---------- Respect reduced-motion settings ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero { animation: none; }
+  .btn { transition: none; }
+}

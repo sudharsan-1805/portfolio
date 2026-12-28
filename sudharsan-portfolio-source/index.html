@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudharsan G | B.Tech Information Technology Student</title>
+  <meta name="description" content="Portfolio of Sudharsan G, a second-year B.Tech Information Technology student at IFET College of Engineering, working toward a career in software engineering.">
+  <meta name="author" content="Sudharsan G">
+  <meta property="og:title" content="Sudharsan G | Portfolio">
+  <meta property="og:description" content="IT student and aspiring software engineer from Villupuram, India.">
+  <meta property="og:type" content="website">
+  <!-- Favicon: "SG" drawn inline. Replace with your own favicon.png if you like. -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23234e9d'/><text x='32' y='42' font-size='28' font-family='Georgia' text-anchor='middle' fill='white'>SG</text></svg>">
+  <!-- Apply the saved theme before the page is drawn, to avoid a flash -->
+  <script>
+    document.documentElement.classList.add('js');
+    var theme;
+    try { theme = localStorage.getItem('theme'); } catch (e) {}
+    if (!theme) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="wrap bar">
+      <a class="logo" href="#home">Sudharsan G</a>
+      <nav aria-label="Main">
+        <ul id="menu" class="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="controls">
+        <button id="themeBtn" class="icon-btn" type="button">Dark mode</button>
+        <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="wrap hero">
+      <div>
+        <h1>Sudharsan G</h1>
+        <p class="lead">I’m an Information Technology student building my programming skills, with the goal of becoming a software engineer.</p>
+        <p>Second-year B.Tech in Information Technology, expected to pass out in 2029.</p>
+        <p class="actions">
+          <a class="btn" href="#contact">Contact Me</a>
+          <a class="btn btn-outline" href="#projects">View Projects</a>
+        </p>
+      </div>
+      <pre class="code" aria-label="Short Python profile of Sudharsan"><code>student = {
+    "name": "Sudharsan G",
+    "branch": "IT",
+    "languages": ["Python", "Java",
+                  "C", "C++"],
+    "goal": "Software Engineer",
+}</code></pre>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2>About</h2>
+      <div>
+        <p>I’m currently in my second year of B.Tech Information Technology at IFET College of Engineering, and I live in Villupuram, India.</p>
+        <p>I work with Python, Java, C and C++, and I want to build a career as a software engineer. Outside my studies, I enjoy reading books.</p>
+      </div>
+    </section>
+
+    <section id="education" class="wrap section">
+      <h2>Education</h2>
+      <article>
+        <h3>B.Tech in Information Technology</h3>
+        <p>IFET College of Engineering</p>
+        <p class="muted">Currently in second year. Expected passing-out year: 2029.</p>
+      </article>
+    </section>
+
+    <section id="skills" class="wrap section">
+      <h2>Skills</h2>
+      <div>
+        <p>Programming languages I currently use:</p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>Java</li>
+          <li>C</li>
+          <li>C++</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2>Projects</h2>
+      <div>
+        <p class="muted">These are placeholders. Real projects will be added here.</p>
+        <div class="cards">
+          <!-- To add a code link inside a card: <a href="YOUR_REPO_URL">View code</a> -->
+          <article class="card">
+            <span class="badge">Placeholder</span>
+            <h3>[Project 1 title]</h3>
+            <p>[What it does and the problem it solves.]</p>
+            <p class="muted">[Language or tools used]</p>
+          </article>
+          <article class="card">
+            <span class="badge">Placeholder</span>
+            <h3>[Project 2 title]</h3>
+            <p>[What it does and what you learned.]</p>
+            <p class="muted">[Language or tools used]</p>
+          </article>
+          <article class="card">
+            <span class="badge">Placeholder</span>
+            <h3>[Project 3 title]</h3>
+            <p>[What it does and your part in it.]</p>
+            <p class="muted">[Language or tools used]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <h2>Contact</h2>
+      <address>
+        <p>Email: <a href="mailto:sudharsanganeshan1805@gmail.com">sudharsanganeshan1805@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919514975787">+91 95149 75787</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/sudharsan-g-977720387" target="_blank" rel="noopener noreferrer">Sudharsan G on LinkedIn (opens in new tab)</a></p>
+        <p>Location: Villupuram, India</p>
+      </address>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year"></span> Sudharsan G</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
